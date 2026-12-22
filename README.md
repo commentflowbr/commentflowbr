@@ -1,8 +1,9 @@
 <p align="center">
-  <a href="https://commentflow.com.br"><img src="https://commentflow.com.br/img/icon-192.png" width="96" alt="CommentFlow"></a>
+  <a href="https://commentflow.com.br"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="img/logo-escuro.png">
+    <img src="img/logo-claro.png" width="420" alt="CommentFlow">
+  </picture></a>
 </p>
-
-<h1 align="center">CommentFlow</h1>
 
 <p align="center"><strong>Comentário ruim some. Conversa boa fica.</strong></p>
 
@@ -16,9 +17,9 @@ O CommentFlow cuida dos comentários das suas páginas do Facebook e do Instagra
 
 ### O que ele faz
 
-- **Modera 24 horas por dia:** palavras que você escolhe, links, telefones, menções e mais. Cada regra apaga ou oculta.
+- **Modera 24 horas por dia:** você escolhe o que deve ser apagado e o que deve ser ocultado.
 - **Respeita a sua lista liberada:** quem está nela sempre passa.
-- **Responde, se você quiser:** respostas por palavra-chave ou com IA, que usa só o que você cadastrou.
+- **Responde, se você quiser:** respostas automáticas para o seu público, do jeito que você definir.
 - **Mostra tudo em um painel:** o que foi apagado, ocultado e respondido, em português, inglês e espanhol.
 
 ### Acesso antecipado
@@ -33,4 +34,4 @@ O aplicativo está em fase de testes, com contas liberadas aos poucos, por convi
 
 **In English:** CommentFlow automatically deletes or hides hateful, scam and spam comments on your Facebook Pages and Instagram, following the rules you set. It is in early access, by invitation. [Join the waitlist](https://commentflow.com.br/en/#lista).
 
-<sub>O CommentFlow não é afiliado à Meta Platforms, Inc.</sub>
+<sub>© 2026 CommentFlow. Todos os direitos reservados. O CommentFlow é um produto de código fechado. O nome, a logo, os textos e o visual não podem ser copiados nem usados sem autorização. O CommentFlow não é afiliado à Meta Platforms, Inc.</sub>
